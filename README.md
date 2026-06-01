@@ -1,4 +1,4 @@
-# Federal Reserve FOMC and SPY Intraday Volatility Project
+# The Impact of Federal Reserve Interest Rate Decisions on U.S. Stock Market Volatility
 
 This repository contains all materials for a coursework project analyzing the impact of Federal Reserve (FOMC) interest rate announcements on intraday stock market volatility and trading activity in the United States.
 
